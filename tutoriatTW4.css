@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3eae3;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.content {
+    background-color: white;
+    max-width: 400px;
+    height: 500px;
+}
+
+.imagine {
+    max-width: 400px;
+    height: 500px;
+}
+
+.imagine img {
+    width: 100%;
+    display:block;
+    border-radius:3% 0 0 3%;
+}
+
+.content {
+    border-radius: 0 3% 3% 0;
+}
+
+.titlu{
+    font-family: "Montserrat", sans-serif;
+    color: #b8b8b8;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+}
+
+.denumire{
+    font-family: "DM Serif Display", serif;
+    margin-left: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-right: 40px;
+}
+
+.descriere{
+    font-family: "Montserrat", sans-serif;
+    color: #b8b8b8;
+    font-size: 15px;
+    margin-left: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-right: 40px;
+
+}
+
+.pret{
+    margin-left: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-right: 40px;
+    color: #2d6b5a;
+
+}
+
+.buton {
+    margin-left: 40px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-right: 40px;
+
+}
+
+.descriere p{
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    color: #b8b8b8;
+    font-size: 15px;
+    margin-top: 60px;
+
+}
+
+.preturi{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 160px;
+    
+}
